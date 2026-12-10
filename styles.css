@@ -38,6 +38,28 @@ section {
   padding: 5%;
 }
 
+/* Font sizes */
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+p {
+  font-size: 1em;
+}
+
 .section-header {
   color: #a3620c;
 }
+
+.white {
+  color: white;
+}
+
