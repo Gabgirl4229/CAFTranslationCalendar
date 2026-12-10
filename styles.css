@@ -33,8 +33,9 @@ main {
 }
 
 section {
-  border: solid 2px #6a4008;
+  border: solid 4px #6a4008;
   border-radius: 1rem;
+  padding: 5%;
 }
 
 .section-header {
