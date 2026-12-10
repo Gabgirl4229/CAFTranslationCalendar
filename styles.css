@@ -56,7 +56,6 @@ p {
 }
 
 .section-header {
-  text-align: center;
   color: #a3620c;
 }
 
@@ -64,7 +63,11 @@ p {
   color: white;
 }
 
+.mid {
+  text-align: center;
+}
+
 .buffer {
-  height: 5%;
+  height: 2em;
   width: 100%;
 }
