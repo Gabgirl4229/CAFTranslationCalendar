@@ -4,6 +4,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  em: 3vw;
 }
 
 /* General webpage look */
@@ -28,7 +29,7 @@ header {
 }
 
 main {
-  padding: 0 5%;
+  padding: 5%;
 }
 
 section {
