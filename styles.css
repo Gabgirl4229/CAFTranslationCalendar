@@ -4,7 +4,8 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-size: 3vw;
+  font-size: 4vw;
+  font-family: Times New Roman, Arial;
 }
 
 /* General webpage look */
@@ -53,6 +54,7 @@ h3 {
 
 p {
   font-size: 1em;
+  display: inline;
 }
 
 /* Text colors and styles */
@@ -75,3 +77,6 @@ p {
 }
 
 /* Dropdown selection */
+option {
+  
+}
