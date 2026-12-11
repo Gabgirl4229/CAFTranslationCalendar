@@ -57,7 +57,7 @@ h3 {
 
 p {
   font-size: 1em;
-  display: inline;
+  display: inline-block;
   margin: 1% 0;
 }
 
@@ -92,5 +92,5 @@ hr {
 
 /* Dropdown selection */
 select {
-  width: 50%;
+  width: 60%;
 }
