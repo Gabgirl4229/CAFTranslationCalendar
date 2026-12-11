@@ -34,7 +34,7 @@ main {
 }
 
 section {
-  border: solid 16px #6a4008;
+  border: solid 12px ##a3620c;
   border-radius: 1rem;
   padding: 15% 5%;
 }
@@ -62,7 +62,7 @@ p {
 }
 
 /* Text colors and styles */
-.section-header {
+.brown {
   color: #a3620c;
 }
 
@@ -76,7 +76,7 @@ p {
 
 /* Divider elements */
 hr {
-  border-top: 4px solid;
+  border-top: 8px solid;
   border-left: 0;
   border-right: 0;
   border-bottom: 0;
