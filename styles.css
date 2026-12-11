@@ -75,6 +75,16 @@ p {
 }
 
 /* Divider elements */
+hr {
+  border-top: 4px solid;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  margin: 5% 0;
+  color: #a3620c;
+}
+
+
 .buffer {
   height: 2em;
   width: 100%;
