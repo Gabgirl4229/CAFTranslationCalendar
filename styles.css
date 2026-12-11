@@ -27,6 +27,9 @@ header {
   top: 0;
   z-index: 100; /* Ensures header is always visible */
   grid-column: 1; /* For body grid shape */
+  text-align: center;
+  align-content: center;
+  height: 4em;
 }
 
 main {
@@ -37,6 +40,10 @@ section {
   border: solid 12px ##a3620c;
   border-radius: 1rem;
   padding: 15% 5%;
+}
+
+img {
+  max-width: 30%;
 }
 
 /* Font sizes */
@@ -84,7 +91,6 @@ hr {
   color: #a3620c;
 }
 
-/* yttsjafpeorigangowledsf */
 .buffer {
   height: 2em;
   width: 100%;
