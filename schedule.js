@@ -1,6 +1,6 @@
 for (let i = 1; i <= 45; i++) {
   // any volunteers who have already locked in their choice should appear on the site
-  service = document.getElementById(i);
+  service = document.getElementById(`${i}`);
   console.log(service.id);
   console.log(service.value);
 
