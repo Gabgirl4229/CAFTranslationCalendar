@@ -8,8 +8,10 @@ for (let i = 1; i <= 45; i++) {
   service.addEventListener('change', (event) => {
     const volunteer = event.target.value;
     console.log(volunteer);
+    
 
     //if (volunteer != 0) {
+      service.backgroundColor = beige;
       // change color of drop down menu to yellow
       // require admin password to lock in choice
     //}
