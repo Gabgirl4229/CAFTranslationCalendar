@@ -99,4 +99,5 @@ hr {
 /* Dropdown selection */
 select {
   width: 60%;
+  background-color: whitesmoke;
 }
