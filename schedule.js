@@ -5,12 +5,13 @@ for (let i = 1; i <= 45; i++) {
   console.log(service.value);
 
   // if volunteers want to change their schedule after, the changes will show as tentative and admin permission will be needed to lock it in
-  //service.addEventListener('change', (event) => {
-    //const volunteer = event.target.value;
+  service.addEventListener('change', (event) => {
+    const volunteer = event.target.value;
+    console.log(volunteer);
 
     //if (volunteer != 0) {
       // change color of drop down menu to yellow
       // require admin password to lock in choice
     //}
-  //}
+  }
 }
