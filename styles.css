@@ -100,4 +100,5 @@ hr {
 select {
   width: 60%;
   background-color: whitesmoke;
+  padding: 0 2%;
 }
