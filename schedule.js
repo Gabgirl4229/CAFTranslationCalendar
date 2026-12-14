@@ -11,7 +11,7 @@ for (let i = 1; i <= 45; i++) {
     
 
     //if (volunteer != 0) {
-      service.backgroundColor = beige;
+      service.style.backgroundColor = beige;
       // change color of drop down menu to yellow
       // require admin password to lock in choice
     //}
