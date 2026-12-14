@@ -39,7 +39,7 @@ main {
 section {
   border: solid 12px #a3620c;
   border-radius: 1rem;
-  padding: 5%;
+  padding: 5% 0 10%;
 }
 
 img {
@@ -49,7 +49,7 @@ img {
 /* Font sizes */
 h1 {
   font-size: 2em;
-  margin: 5% 0;
+  margin: 5% 0 10%;
 }
 
 h2 {
