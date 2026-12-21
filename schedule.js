@@ -41,6 +41,6 @@ services.forEach((selectElement) => {
     }
     
     // Require admin password to lock in choice
-  }
+    
   });
 });
