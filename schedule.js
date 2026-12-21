@@ -29,7 +29,8 @@ services.forEach((selectElement) => {
         },
         body: JSON.stringify({
           service: event.target.id,
-          official: volunteerCurr
+          official: volunteerCurr,
+          pending: ""
         })
       });
       
