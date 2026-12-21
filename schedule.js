@@ -15,8 +15,9 @@ services.forEach((selectElement) => {
       selectElement.disabled = "true";
 
       try {
-        const response = await fetch(API_URL, {
+        await fetch(API_URL, {
           method: "POST",
+          mode: "no-cors",
           headers: {
             "Content-Type": "text/plain;charset=utf-8"
           },
@@ -25,14 +26,8 @@ services.forEach((selectElement) => {
             value: volunteer
           })
         });
-
-        const result = await response.json();
-
-        if (!result.success) {
-          throw new Error("Spreadsheet update failed!");
-        }
-
-        console.log("Spreadsheet updated");
+        
+        console.log("Spreadsheet updated (maybe)");
       } catch (error) {
         console.error("Oops! ", error);
       } finally {
