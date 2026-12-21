@@ -81,6 +81,16 @@ p {
   text-align: center;
 }
 
+.special-condition {
+  color: darkred;
+}
+
+.special-condition::before {
+  content: "\2731";
+  margin-right: 8px;
+  font-size: 1.1em;
+}
+
 /* Divider elements */
 hr {
   border-top: 8px solid;
