@@ -102,3 +102,33 @@ select {
   background-color: whitesmoke;
   padding-left: 0.5em;
 }
+
+/* Hamburger button */
+a.icon {
+  /* Position it on the left of the screen */
+  position: absolute;
+  left: 0;
+  top: 0;
+  /* Make its height fill the bar and ensure height/width are proportional */
+  height: 100%;
+  aspect-ratio: 1/1;
+  /* Put everything in the middle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Transparent hamburger container */
+a.icon .menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 50%;
+  height: 50%;
+}
+
+/* Hamburger lines */
+a.icon .menu span {
+  height: 20%;
+  background-color: #fff;
+}
