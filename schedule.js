@@ -5,7 +5,7 @@ const API_URL = "https://script.google.com/macros/s/AKfycbzEJqnnxOtSfMashgKDRgGn
 
 services.forEach((selectElement) => {
   // Collect the original values before any changes are made
-  volunteerPrev = selectElement.value;
+  let volunteerPrev = selectElement.value;
   
   selectElement.addEventListener('change', async (event) => {
     // When a change is made, save the new value in this variable
@@ -16,10 +16,9 @@ services.forEach((selectElement) => {
       selectElement.style.backgroundColor = "beige";
     }
     
-    // Save changes to the spreadsheet
-    selectElement.value = volunteerCurr;
     selectElement.disabled = "true";
-    
+
+    // Save changes to the spreadsheet
     try {
       await fetch(API_URL, {
         method: "POST",
@@ -29,12 +28,14 @@ services.forEach((selectElement) => {
         },
         body: JSON.stringify({
           service: event.target.id,
-          official: volunteerCurr,
-          pending: ""
+          official: (volunteerPrev != 0) ? "" : volunteerCurr, // Save to official roster if slot was previously empty
+          pending: (volunteerPrev != 0) ? volunteerCurr : "" // Save to pending roster if someone else was already volunteering
         })
       });
+
+      // Remember the new selection
+      volunteerPrev = volunteerCurr;
       
-      console.log("Spreadsheet updated (maybe)");
     } catch (error) {
       console.error("Oops! ", error);
     } finally {
