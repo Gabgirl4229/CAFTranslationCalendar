@@ -149,20 +149,40 @@ details[open] summary::after {
   padding-left: 1em;
   margin-bottom: -12px;
   position: relative;
-  z-index: 2;
+  z-index: 0;
 }
 
 .tab {
-  color: #a3620c;
-  font:  inherit;
-  padding: 2%;
+  background: #a3620c;
+  color: white;
+  
+  padding: 2% 4%;
   cursor: pointer;
 
   border-radius: 1rem;
+  border: 6px solid #a05600;
+}
+
+.tab::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: transparent;
+  border: 6px solid #a05600;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  transform: perspective(120px) rotateX(28deg);
+  transform-origin: bottom;
+  transition: background-color 0.15s ease;
 }
 
 .active {
-  z-indez: 3;
+  z-index: 1;
+}
+
+.active::before {
+  background-color: #a05600;
 }
 
 /* Hamburger button */
