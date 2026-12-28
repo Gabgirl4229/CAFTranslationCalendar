@@ -1,5 +1,5 @@
 const section = document.getElementById('songs');
-console.log("Sction name: ", section);
+console.log("Section name: ", section);
 
 fetch('songlist.json')
   .then(response => response.json())
@@ -9,6 +9,6 @@ fetch('songlist.json')
       const heading = document.createElement('h2');
       heading.textContent = item["es-title"];
       section.appendChild(heading);
-    });
+    })
   })
   .catch(error => console.error("Error: ", error));
