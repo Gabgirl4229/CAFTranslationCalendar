@@ -128,13 +128,13 @@ summary::-webkit-details-marker {
 
 summary::after {
   content: "";
-  width: 16px;
-  height: 16px;
+  width: 1em;
+  height: 1em;
   position: relative;
   display: inline-block;
   background:
-    linear-gradient(#000, #000) center / 100% 1em no-repeat,
-    linear-gradient(#000, #000) center / 1em 100% no-repeat;
+    linear-gradient(#000, #000) center / 100% 0.25em no-repeat,
+    linear-gradient(#000, #000) center / 0.25em 100% no-repeat;
   transition: transform 0.2s ease;
 }
 
