@@ -39,7 +39,7 @@ main {
 section {
   border: solid 12px #a3620c;
   border-radius: 1rem;
-  padding: 5% 5% 20%;
+  padding: 6%;
 }
 
 img {
@@ -97,7 +97,7 @@ hr {
   border-left: 0;
   border-right: 0;
   border-bottom: 0;
-  margin: 2% 0;
+  margin: 3% 0;
   color: #a3620c;
 }
 
