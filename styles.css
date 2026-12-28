@@ -139,7 +139,7 @@ summary::after {
 }
 
 details[open] summary::after {
-  content: "-";
+  background: linear-gradient(#000, #000) center / 100% 0.25em no-repeat;
 }
 
 /* Tabs to separate pages */
