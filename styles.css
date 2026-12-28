@@ -136,6 +136,29 @@ details[open] summary::after {
   content: "-";
 }
 
+/* Tabs to separate pages */
+.tab-bar {
+  display: flex;
+  gap: 6px;
+  padding-left: 1em;
+  margin-bottom: -12px;
+  position: relative;
+  z-index: 2;
+}
+
+.tab {
+  color: #a3620c;
+  font:  inherit;
+  padding: 2%;
+  cursor: pointer;
+
+  border-radius: 1rem;
+}
+
+.active {
+  z-indez: 3;
+}
+
 /* Hamburger button */
 a.icon {
   /* Position it on the left of the screen */
