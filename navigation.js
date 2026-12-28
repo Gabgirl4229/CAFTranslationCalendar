@@ -1,4 +1,4 @@
-openPanel(panel, tab) {
+function openPanel(panel, tab) {
   document.querySelectorAll('section').style.display = "none"; // Closes all panels
   document.querySelectorAll('.active')?.classList.remove('active'); // Removes the active class from the last active tab
   
