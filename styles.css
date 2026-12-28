@@ -91,6 +91,13 @@ p {
   font-size: 1.1em;
 }
 
+.song {
+  all: unset;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
 /* Divider elements */
 hr {
   border-top: 8px solid;
