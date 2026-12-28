@@ -8,12 +8,19 @@ function getSong(song) {
   const esName = document.createElement('h2');
   esName.textContent = song["es-name"];
   const enName = document.createElement('h3');
-  
   enName.textContent = song["en-name"];
+
+  // Create English lyrics
+  const div = document.createElement('div');
+  const lines = item["lines"]
+    .map(line => `<p>${line}</p>`)
+    .join('');
+  div.innerHTML = lines;
 
   // Add everything to the section
   section.appendChild(esName);
   section.appendChild(enName);
+  section.appendChild(div);
 }
 
 function startup() {
@@ -35,7 +42,7 @@ function startup() {
         button.textContent = item["es-name"];
         
         // Give the button its onclick command
-        button.addEventListener('click', () => {getSong(item["es-name"])});
+        button.addEventListener('click', () => {getSong(item)});
 
         // Add this thing to the list
         heading.appendChild(button);
