@@ -2,7 +2,7 @@ const section = document.getElementById('songs');
 
 function getSong(song) {
   // Clear the area before doing anything
-
+  section.replaceChildren();
   
   // Create Spanish title and English subtitle
   const esName = document.createElement('h2');
@@ -18,7 +18,7 @@ function getSong(song) {
 
 function startup() {
   // Clear the area before doing anything
-  
+  section.replaceChildren();
   
   // Get the JSON file
   fetch('songlist.json')
