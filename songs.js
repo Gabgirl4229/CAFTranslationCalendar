@@ -12,7 +12,7 @@ function getSong(song) {
 
   // Create English lyrics
   const div = document.createElement('div');
-  const lines = song["lines"]
+  const lines = song["en-lines"]
     .map(line => `<p>${line}</p>`)
     .join('');
   div.innerHTML = lines;
