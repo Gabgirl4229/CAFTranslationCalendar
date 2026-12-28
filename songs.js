@@ -25,9 +25,20 @@ function startup() {
     .then(response => response.json())
     .then(data => {
       data.forEach(item => {
-        // Display a list of all the Spanish song titles as clickable links (WIP)
+        // Create a button wrapped inside a header style
         const heading = document.createElement('h2');
-        heading.textContent = item["es-name"];
+        const button = document.createElement('button');
+
+        // Give the button attributes like class and text
+        button.type = 'button';
+        button.className = 'song';
+        button.textContent = item["es-name"];
+        
+        // Give the button its onclick command
+        button.addEventListener('click', () => {getSong(item["es-name"])});
+
+        // Add this thing to the list
+        heading.appendChild(button);
         section.appendChild(heading);
       })
     })
