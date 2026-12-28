@@ -176,7 +176,7 @@ details[open] summary::after {
 }
 
 .tab + .tab {
-  margin-left: -16px;
+  margin-left: -0.8em;
 }
 
 .active {
