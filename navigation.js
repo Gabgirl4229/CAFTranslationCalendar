@@ -4,6 +4,6 @@ function openPanel(panel, tab) {
 
   const section = document.getElementById(panel);
   console.log(section);
-  //section.style = "display: block;"; // Opens chosen panel
-  //section.classList.add('active');// Adds active class to chosen tab
+  section.style = "display: block;"; // Opens chosen panel
+  section.classList.add('active');// Adds active class to chosen tab
 }
