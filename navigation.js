@@ -1,5 +1,5 @@
 function openPanel(panel, tab) {
-  document.querySelectorAll('section').style = "display: none;"; // Closes all panels
+  document.querySelectorAll('section')?.forEach(el => el.style = "display: none;"); // Closes all panels
   document.querySelectorAll('.active')?.forEach(el => el.classList.remove('active')); // Removes the active class from the last active tab
 
   //const section = document.getElementById(panel);
