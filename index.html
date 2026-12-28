@@ -6,6 +6,7 @@
   <title>Home</title>
   <link rel="stylesheet" href="styles.css" tyh3e="text/css">
   <script src="schedule.js" defer></script>
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <header>
@@ -13,10 +14,10 @@
   </header>
   <main>
     <nav class="tab-bar">
-        <button class="tab active">Schedule</button>
-        <button class="tab">Songs</button>
+        <button class="tab active" onclick="openPanel('#schedule', this)">Schedule</button>
+        <button class="tab" onclick="openPanel('#songs', this)">Songs</button>
       </nav>
-    <section>
+    <section id="schedule">
       <h1 class="brown mid">January</h1>
       <details>
         <summary><h2>Sunday, January 2</h2></summary>
@@ -572,6 +573,9 @@
         </select>
       <div class="buffer"></div>
       </details>
+    </section>
+    <section id="songs" style="display: none;">
+      
     </section>
   </main>
 </body>
