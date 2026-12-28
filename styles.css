@@ -127,9 +127,15 @@ summary::-webkit-details-marker {
 }
 
 summary::after {
-  content: "+";
-  font-size: 1.5em;
-  line-height: 1;
+  content: "";
+  width: 16px;
+  height: 16px;
+  position: relative;
+  display: inline-block;
+  background:
+    linear-gradient(#000, #000) center / 100% 4px no-repeat,
+    linear-gradient(#000, #000) center / 4px 100% no-repeat;
+  transition: transform 0.2s ease;
 }
 
 details[open] summary::after {
