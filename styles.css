@@ -145,7 +145,6 @@ details[open] summary::after {
 /* Tabs to separate pages */
 .tab-bar {
   display: flex;
-  gap: 6px;
   padding-left: 1em;
   margin-bottom: -12px;
   position: relative;
@@ -153,14 +152,12 @@ details[open] summary::after {
 }
 
 .tab {
-  background: #a3620c;
+  background: none;
   color: white;
-  
-  padding: 2% 4%;
+  padding: 8% 8% 2%;
   cursor: pointer;
-
-  border-radius: 1rem;
-  border: 6px solid #a05600;
+  border: none;
+  position: relative;
 }
 
 .tab::before {
@@ -168,13 +165,17 @@ details[open] summary::after {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: transparent;
+  background: #a3620c;
   border: 6px solid #a05600;
   border-bottom: none;
-  border-radius: 10px 10px 0 0;
-  transform: perspective(120px) rotateX(28deg);
+  border-radius: 20px 20px 0 0;
+  transform: perspective(180px) rotateX(30deg);
   transform-origin: bottom;
   transition: background-color 0.15s ease;
+}
+
+.tab + .tab {
+  margin-left: -16px;
 }
 
 .active {
