@@ -7,7 +7,7 @@ function startup(section) {
     document.querySelectorAll('select')?.forEach(el => {
       // Create option children
       for (let i = 0; i <= 7; i++) {
-        const option = document.createElmeent('option');
+        const option = document.createElement('option');
         option.value = '${i}';
         option.textContent = volunteers[i];
         el.appendChild(option);
