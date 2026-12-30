@@ -28,6 +28,18 @@ function startup(section) {
 
   if (section.id == "schedule") {
     // Find all instances of dropdown
+    document.querySelectorAll('select')?.forEach(el => {
+      for (let i = 0; i <= 7; i++) {
+        const option = document.createElmeent('option');
+        option.value = '${i}';
+        option.textContent = "bleh"; // should correspond to volunteer name (WIP)
+        
+      }
+      
+      
+      
+      el.style = "display: none;"
+    });
 
     // Create option children
 
