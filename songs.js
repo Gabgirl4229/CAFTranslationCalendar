@@ -24,38 +24,43 @@ function getSong(song) {
   section.appendChild(div);
 }
 
-function startup() {
-  // Clear the area before doing anything
-  section.replaceChildren();
+function startup(section) {
 
-  // Create the search bar
-  //const searchBar = document.createElement('form');
-  //searchBar.onsubmit = "return false;";
+  if (section.id == "schedule") {
+    // Find all instances of dropdown
 
+    // Create option children
+
+    // Add them to each dropdown
+  }
   
-  // Get the JSON file
-  fetch('songlist.json')
-    .then(response => response.json())
-    .then(data => {
-      data.forEach(item => {
-        // Create a button wrapped inside a header style
-        const heading = document.createElement('h2');
-        const button = document.createElement('button');
-
-        // Give the button attributes like class and text
-        button.type = 'button';
-        button.className = 'songtitle';
-        button.textContent = item["es-name"];
-        
-        // Give the button its onclick command
-        button.addEventListener('click', () => {getSong(item)});
-
-        // Add this thing to the list
-        heading.appendChild(button);
-        section.appendChild(heading);
-      })
-    })
-    .catch(error => console.error("Error: ", error));
+  if (section.id == "songs") {
+    // Clear the area before doing anything
+      section.replaceChildren();
+      
+      // Get the JSON file
+      fetch('songlist.json')
+        .then(response => response.json())
+        .then(data => {
+          data.forEach(item => {
+            // Create a button wrapped inside a header style
+            const heading = document.createElement('h2');
+            const button = document.createElement('button');
+    
+            // Give the button attributes like class and text
+            button.type = 'button';
+            button.className = 'songtitle';
+            button.textContent = item["es-name"];
+            
+            // Give the button its onclick command
+            button.addEventListener('click', () => {getSong(item)});
+    
+            // Add this thing to the list
+            heading.appendChild(button);
+            section.appendChild(heading);
+          })
+        })
+        .catch(error => console.error("Error: ", error));
+  }
+  
 }
-
-startup()
