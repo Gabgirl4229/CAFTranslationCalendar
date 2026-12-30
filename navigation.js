@@ -5,4 +5,10 @@ function openPanel(panel, tab) {
   const section = document.getElementById(panel);
   section.style = "display: block;"; // Opens chosen panel
   tab.classList.add('active');// Adds active class to chosen tab
+
+  // Populate any fields that need to be set up using js
+  startup(section);
 }
+
+// Load content in all the pages upon starting
+document.querySelectorAll('section')?.forEach(el => startup(el));
