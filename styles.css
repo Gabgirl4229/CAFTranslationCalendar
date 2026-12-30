@@ -68,11 +68,6 @@ p {
   margin: 3% 0;
 }
 
-p::empty::before {
-  content: "\00a0";
-  display: inline-block;
-}
-
 /* Text colors and styles */
 .brown {
   color: #a3620c;
@@ -97,6 +92,11 @@ p::empty::before {
 }
 
 .song {
+  display: flex;
+  flex-direction: column;
+}
+
+.songtitle {
   all: unset;
   cursor: pointer;
   font: inherit;
