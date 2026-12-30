@@ -64,7 +64,7 @@
       "Jesus",
       "I cannot find the words",
       "To possibly describe what happened in me",
-      "When I met You",
+      "The moment I met You",
       "",
       "And now I, now I love You",
       "Now I will forever serve You",
@@ -102,7 +102,57 @@
       "Jesus",
       "I cannot find the words",
       "To possibly describe what happened in me",
-      "When I met You"
+      "The moment I met You"
+    ]
+  },
+  {
+    "es-name": "La Bondad de Diós",
+    "en-name": "Goodness of God",
+    "es-lines": [
+      "Te amo Dios",
+      "Tu amor nunca me falla",
+      "Mi existir",
+      "En tus manos está",
+      "Desde el momento que despierto",
+      "Hasta el anochecer",
+      "Yo cantaré de la bondad de Dios",
+      "En mi vida has sido bueno",
+      "En mi vida has sido tan, tan fiel",
+      "Con mi ser, con cada aliento",
+      "Tu fidelidad sigue persiguiéndome",
+      "Todo lo que soy te lo entrego hoy",
+      "A ti me rendiré"
+    ],
+    "en-lines": [
+      "I love you Lord",
+      "For Your mercy never fails me",
+      "All my days",
+      "I've been held in Your hands",
+      "",
+      "From the moment that I wake up",
+      "Until I lay my head",
+      "Oh I will sing of the goodness of God",
+      "",
+      "All my life You have been faithful",
+      "All my life You have been so, so good",
+      "With every breath that I am able",
+      "Oh I will sing of the goodness of God",
+      "",
+      "'Cause Your goodness is running, running after me",
+      "'Cause Your goodness is running, running after me",
+      "With my life laid down, I surrender now",
+      "I give You everything",
+      "'Cause Your goodness is running, running after me",
+      "",
+      "All my life You have been faithful",
+      "All my life You have been so, so good",
+      "With every breath that I am able",
+      "Oh I will sing of the goodness of God",
+      "",
+      "All my life You have been faithful",
+      "All my life You have been so, so good",
+      "With every breath that I am able",
+      "Oh I will sing of the goodness of God"
     ]
   },
   {
@@ -259,7 +309,12 @@
   {
     "es-name": "test 2",
     "en-name": "",
-    "lines": [
+    "es-lines": [
+      "line 1",
+      "line 2",
+      "line 3"
+    ],
+    "en-lines": [
       "line 1",
       "line 2",
       "line 3"
