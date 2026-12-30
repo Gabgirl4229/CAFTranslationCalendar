@@ -25,25 +25,19 @@ function getSong(song) {
 }
 
 function startup(section) {
+  const volunteers = ["   ", "Annie", "Danisha", "Gabriella", "Ismael", "Karen", "Victoria", "Zamir"]
 
   if (section.id == "schedule") {
     // Find all instances of dropdown
     document.querySelectorAll('select')?.forEach(el => {
+      // Create option children
       for (let i = 0; i <= 7; i++) {
         const option = document.createElmeent('option');
         option.value = '${i}';
-        option.textContent = "bleh"; // should correspond to volunteer name (WIP)
-        
+        option.textContent = volunteers[i];
+        el.appendChild(option);
       }
-      
-      
-      
-      el.style = "display: none;"
     });
-
-    // Create option children
-
-    // Add them to each dropdown
   }
   
   if (section.id == "songs") {
