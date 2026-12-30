@@ -68,6 +68,10 @@ p {
   margin: 3% 0;
 }
 
+p::empty::before {
+  content: "\00a0";
+}
+
 /* Text colors and styles */
 .brown {
   color: #a3620c;
