@@ -25,9 +25,10 @@ function getSong(song) {
 }
 
 function startup(section) {
-  const volunteers = ["   ", "Annie", "Danisha", "Gabriella", "Ismael", "Karen", "Victoria", "Zamir"]
 
   if (section.id == "schedule") {
+    const volunteers = ["   ", "Annie", "Danisha", "Gabriella", "Ismael", "Karen", "Victoria", "Zamir"];
+    
     // Find all instances of dropdown
     document.querySelectorAll('select')?.forEach(el => {
       // Create option children
