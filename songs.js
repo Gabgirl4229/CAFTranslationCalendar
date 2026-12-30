@@ -12,6 +12,7 @@ function getSong(song) {
 
   // Create English lyrics
   const div = document.createElement('div');
+  div.className = 'song';
   const lines = song["en-lines"]
     .map(line => `<p>${line}</p>`)
     .join('');
@@ -38,7 +39,7 @@ function startup() {
 
         // Give the button attributes like class and text
         button.type = 'button';
-        button.className = 'song';
+        button.className = 'songtitle';
         button.textContent = item["es-name"];
         
         // Give the button its onclick command
