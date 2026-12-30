@@ -27,6 +27,11 @@ function getSong(song) {
 function startup() {
   // Clear the area before doing anything
   section.replaceChildren();
+
+  // Create the search bar
+  //const searchBar = document.createElement('form');
+  //searchBar.onsubmit = "return false;";
+
   
   // Get the JSON file
   fetch('songlist.json')
